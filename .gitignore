@@ -2,10 +2,17 @@
 __pycache__/
 *.pyc
 .ruff_cache/
+.pytest_cache/
 .venv/
 venv/
 
 .workbuddy-ai/
+.repowise/
+
+# 本地工具配置，不进仓库
+.claude/
+.vscode/
+.mcp.json
 
 # 二进制向量库：每次跑都会变，可用 build_index.py 重建
 data/chroma_db/
